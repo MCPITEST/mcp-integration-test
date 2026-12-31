@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0+2
+
+- Add pub.dev topics to `mcp_integration_test` to improve discoverability. No runtime changes.
+
 ## 0.3.0+1
 
 - Update the README with a demo, MCP client setup, and natural-language examples for automating regression tests. No API or runtime changes.

@@ -246,26 +246,6 @@ To run the server from source, use
 from the repository root. This can also replace the arguments in `.mcp.json`
 with `["run", "packages/mcp_integration_test_server/bin/mcp_integration_test_server.dart"]`.
 
-## Publishing
-
-For the `0.3.0+1` documentation update, publish only `mcp_integration_test`.
-The protocol and server remain at `0.3.0`. For coordinated releases, publish in dependency order:
-
-1. `packages/mcp_integration_test_protocol`
-2. `packages/mcp_integration_test`
-3. `packages/mcp_integration_test_server`
-
-Before validating a release, remove local `pubspec_overrides.yaml` files
-from the package directories so validation uses hosted dependencies. After
-publishing each dependency, wait until its version resolves from pub.dev before
-validating the next package. Run `dart pub publish --dry-run` in the protocol
-and server directories, and `flutter pub publish --dry-run` in the Flutter
-package directory. Review the included files and validation output, then run
-the corresponding publish command without `--dry-run` when ready.
-
-Restore the local overrides described above to resume local development.
-The example remains unpublished and uses the local Flutter package.
-
 ## Notes / limits
 
 - Requires Flutter **>= 3.35.0** (Dart 3.9).
