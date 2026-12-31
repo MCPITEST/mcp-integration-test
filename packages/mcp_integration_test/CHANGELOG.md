@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0+1
+
+- Update the README with a demo, MCP client setup, and natural-language examples for automating regression tests. No API or runtime changes.
+
 ## 0.3.0
 
 - No API changes; released as `0.3.0` to keep the three packages on the same version.

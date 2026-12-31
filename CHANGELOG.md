@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0+1
+
+- Refresh the `mcp_integration_test` README on pub.dev. The server and protocol remain at `0.3.0`.
+
 ## 0.3.0
 
 - Release all three packages as `0.3.0`; the Flutter harness and MCP server now require `mcp_integration_test_protocol` ^0.3.0. Only the MCP server has new features; the protocol and Flutter harness have no API changes.

@@ -248,7 +248,8 @@ with `["run", "packages/mcp_integration_test_server/bin/mcp_integration_test_ser
 
 ## Publishing
 
-All three packages are versioned at `0.3.0`. Publish in dependency order:
+For the `0.3.0+1` documentation update, publish only `mcp_integration_test`.
+The protocol and server remain at `0.3.0`. For coordinated releases, publish in dependency order:
 
 1. `packages/mcp_integration_test_protocol`
 2. `packages/mcp_integration_test`
