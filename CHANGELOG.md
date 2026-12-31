@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0+2
+
+- Add pub.dev topics to `mcp_integration_test` to improve discoverability. No runtime changes.
+
 ## 0.3.0+1
 
 - Refresh the `mcp_integration_test` README on pub.dev. The server and protocol remain at `0.3.0`.

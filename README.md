@@ -248,7 +248,7 @@ with `["run", "packages/mcp_integration_test_server/bin/mcp_integration_test_ser
 
 ## Publishing
 
-For the `0.3.0+1` documentation update, publish only `mcp_integration_test`.
+For the `0.3.0+2` metadata update, publish only `mcp_integration_test`.
 The protocol and server remain at `0.3.0`. For coordinated releases, publish in dependency order:
 
 1. `packages/mcp_integration_test_protocol`
