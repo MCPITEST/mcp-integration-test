@@ -248,8 +248,30 @@ with `["run", "packages/mcp_integration_test_server/bin/mcp_integration_test_ser
 
 ## Publishing
 
-For the `0.3.0+2` metadata update, publish only `mcp_integration_test`.
-The protocol and server remain at `0.3.0`. For coordinated releases, publish in dependency order:
+### GitHub Actions (Flutter package only)
+
+In the [pub.dev package admin](https://pub.dev/packages/mcp_integration_test/admin),
+enable GitHub Actions publishing for `MCPITEST/mcp-integration-test` with tag
+pattern `v{{version}}`, events `push` and `workflow_dispatch`, and no required
+environment. Save the settings. Authentication uses OIDC, not a stored token.
+Restrict creation of `v*` tags to release maintainers in GitHub rulesets.
+
+After merging the release PR, tag the reviewed commit on `master`. For example:
+
+```bash
+git fetch origin master
+git tag v0.3.0+2 origin/master
+git push origin refs/tags/v0.3.0+2
+```
+
+The workflow checks the tag against the Flutter package version, runs CI, then
+publishes only `packages/mcp_integration_test`. Merging alone does not publish.
+To retry an unpublished version, run `gh workflow run publish.yml --ref v0.3.0+2`.
+Branch refs are rejected. Do not also publish the same version manually.
+
+### Manual publishing and coordinated releases
+
+For coordinated releases, publish in dependency order:
 
 1. `packages/mcp_integration_test_protocol`
 2. `packages/mcp_integration_test`
